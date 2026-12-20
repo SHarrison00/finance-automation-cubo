@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is git-ignored.
+# image_tag is not set here: it is passed with -var each time you deploy.
+project_id  = "your-gcp-project-id"
+region      = "europe-west2"
+bucket_name = "afc-cubo-finance"
+sheet_name  = "Cubo Treasury"
+api_key     = "" # generate with: openssl rand -hex 32, and add the same value to the Apps Script

@@ -1,0 +1,5 @@
+# Only Dockerfile, main.py and requirements.txt are uploaded to Cloud Build
+*
+!Dockerfile
+!main.py
+!requirements.txt
