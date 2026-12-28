@@ -91,7 +91,7 @@ resource "google_artifact_registry_repository" "repo" {
 # (see the service_account_email output).
 
 resource "google_service_account" "cloud_run" {
-  account_id   = "${local.service_name}-run"
+  account_id   = "cubo-cloud-run"
   display_name = "AFC Cubo finance Cloud Run service"
 
   depends_on = [google_project_service.apis]

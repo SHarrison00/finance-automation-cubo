@@ -3,7 +3,7 @@
 ## How to update the transactions
 
 1. **Download a bank export.** Download a CSV export of the club account from the bank. Name it something useful, e.g. `transactions_up_to_nov_22_2026.csv`. Pick dates that start on or before the last transaction already in the sheet, so nothing is missed. Overlapping dates are fine, because duplicates are removed automatically.
-2. **Upload it to the bucket.** In the Google Cloud console, open *Cloud Storage > Buckets*, open the finance bucket, go into `raw/transactions/`, and click *Upload*.
+2. **Upload it to the bucket.** In the Google Cloud console, select the `afc-cubo-finance` project, open *Cloud Storage > Buckets*, open the `afc-cubo-finance` bucket, go into `raw/transactions/`, and click *Upload*.
 3. **Click the button.** In the *Cubo Treasury* sheet, choose *AFC Cubo Finance > Update Transactions*.
 4. **Read the message.**
    - *"Found N new transactions. Update the sheet?"* Click **Yes**. When it finishes, you'll see *"Done. N new transactions added."*
@@ -18,8 +18,10 @@
 
 ## Where the backups live
 
-- **Raw bank exports:** `raw/transactions/` in the bucket.
-- **Categorised copies:** `processed/transactions/snapshots/` in the bucket. Every update saves a dated copy of all transactions with their categories. The newest is also in `processed/transactions/latest/`. These are only backups: the categories you work with are always the ones in the sheet.
+All in the `afc-cubo-finance` bucket, unless noted.
+
+- **Raw bank exports:** `raw/transactions/`.
+- **Categorised copies:** `processed/transactions/snapshots/`. Every update saves a dated copy of all transactions with their categories. The newest is also in `processed/transactions/latest/`. These are only backups: the categories you work with are always the ones in the sheet.
 - **The sheet itself:** *File > Version history* in Google Sheets can restore an earlier version.
 
 If anything is unclear or goes wrong, contact Sam Harrison.
