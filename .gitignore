@@ -2,3 +2,17 @@ venv/
 __pycache__/
 *.pyc
 .env
+.DS_Store
+
+# Bank data: contains names and account numbers, never commit
+data/
+*.csv
+
+# Terraform
+terraform/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Editor settings (personal; the code standard lives in pyproject.toml)
+.vscode/
